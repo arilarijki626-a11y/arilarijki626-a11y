@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentasi Internet of Things (IoT) - Detail & Komprehensif</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        tech: {
+                            primary: '#6366f1',
+                            secondary: '#a855f7',
+                            dark: '#1e1b4b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-morphism {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #4f46e5, #1e1b4b);
+        }
+        .hover-card:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .text-gradient {
+            background: linear-gradient(to r, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+
+    <!-- 1. Header / Hero Section -->
+    <header class="hero-gradient min-h-screen flex items-center justify-center relative px-6 overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-20 pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-indigo-500 rounded-full blur-[120px] animate-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-500 rounded-full blur-[150px]"></div>
+        </div>
+
+        <div class="max-w-5xl w-full text-center z-10 animate__animated animate__fadeIn">
+            <div class="inline-block px-4 py-1 mb-6 rounded-full bg-white/10 border border-white/20 text-indigo-200 text-sm font-medium tracking-wider uppercase">
+                Teknologi Masa Depan & Konektivitas Global
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                Internet of Things <br><span class="text-gradient">(IoT)</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-indigo-100 font-light mb-10 leading-relaxed opacity-90 max-w-3xl mx-auto">
+                Transformasi Digital melalui Integrasi Sensor, Data, dan Otomatisasi untuk Kehidupan yang Lebih Cerdas.
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                <a href="#definisi" class="bg-white text-indigo-900 px-8 py-4 rounded-xl font-bold hover:bg-indigo-50 transition shadow-2xl">
+                    Mulai Eksplorasi
+                </a>
+            </div>
+        </div>
+        
+        <a href="#definisi" class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white animate-bounce">
+            <i data-lucide="chevron-down" class="w-8 h-8"></i>
+        </a>
+    </header>
+
+    <!-- 2. Section Definisi IoT (DIPERPANJANG) -->
+    <section id="definisi" class="py-24 px-6 bg-white reveal">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-sm font-bold text-indigo-600 uppercase tracking-widest mb-2">Konsep Dasar</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6 text-slate-900">Apa Sebenarnya Internet of Things?</h3>
+                    <div class="h-1 w-20 bg-gradient-to-r from-indigo-500 to-purple-500 mb-8 rounded-full"></div>
+                    <p class="text-lg text-slate-600 leading-relaxed mb-6">
+                        Internet of Things (IoT) bukan sekadar menghubungkan perangkat ke WiFi. Ini adalah sebuah ekosistem raksasa di mana **objek fisik**—mulai dari lampu jalan, mesin pabrik, hingga jam tangan—diberikan "indera" berupa sensor.
+                    </p>
+                    <p class="text-lg text-slate-600 leading-relaxed mb-6">
+                        Objek-objek ini kemudian mengumpulkan data dari lingkungan sekitar, mengirimkannya melalui jaringan internet, dan diproses oleh algoritma cerdas untuk melakukan aksi tertentu tanpa perlu campur tangan manusia.
+                    </p>
+                    <div class="bg-indigo-50 p-6 rounded-2xl border-l-4 border-indigo-500">
+                        <p class="text-indigo-800 font-medium italic">"IoT membuat dunia fisik menjadi satu sistem informasi yang besar, dapat dipantau, dan dapat diprogram."</p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-white p-2 rounded-3xl shadow-2xl relative z-10">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="p-6 rounded-2xl bg-slate-50 flex flex-col items-center text-center">
+                                <i data-lucide="cpu" class="w-12 h-12 text-indigo-600 mb-4"></i>
+                                <h4 class="font-bold">Hardware</h4>
+                                <p class="text-xs text-slate-500 mt-2">Sensor dan mikroprosesor yang membaca data.</p>
+                            </div>
+                            <div class="p-6 rounded-2xl bg-indigo-600 text-white flex flex-col items-center text-center shadow-lg shadow-indigo-200">
+                                <i data-lucide="wifi" class="w-12 h-12 mb-4"></i>
+                                <h4 class="font-bold">Connectivity</h4>
+                                <p class="text-xs text-indigo-100 mt-2">Media komunikasi (Cloud, Bluetooth, WiFi).</p>
+                            </div>
+                            <div class="p-6 rounded-2xl bg-slate-50 flex flex-col items-center text-center">
+                                <i data-lucide="brain-circuit" class="w-12 h-12 text-purple-600 mb-4"></i>
+                                <h4 class="font-bold">Intelligence</h4>
+                                <p class="text-xs text-slate-500 mt-2">Pengolahan data menjadi informasi berguna.</p>
+                            </div>
+                            <div class="p-6 rounded-2xl bg-slate-50 flex flex-col items-center text-center">
+                                <i data-lucide="layers" class="w-12 h-12 text-blue-600 mb-4"></i>
+                                <h4 class="font-bold">Application</h4>
+                                <p class="text-xs text-slate-500 mt-2">Antarmuka pengguna (Dashboard/Mobile App).</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Decorative Circle -->
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-indigo-100 rounded-full -z-0"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Section Jenis-Jenis IoT (DETAIL) -->
+    <section class="py-24 px-6 bg-slate-50 reveal">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Klasifikasi & Jenis IoT</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">IoT memiliki cakupan yang sangat luas, dari kebutuhan personal hingga infrastruktur negara.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Jenis 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover-card border border-slate-100 flex gap-6">
+                    <div class="shrink-0 w-16 h-16 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center">
+                        <i data-lucide="home" class="w-8 h-8"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">Consumer IoT (Smart Home)</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Fokus pada kenyamanan individu. Perangkat terhubung untuk memudahkan aktivitas harian.</p>
+                        <ul class="text-xs text-slate-400 space-y-1">
+                            <li>• Smart Lighting (Lampu otomatis)</li>
+                            <li>• Voice Assistant (Alexa/Google Home)</li>
+                            <li>• Kulkas & Mesin Cuci Pintar</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Jenis 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover-card border border-slate-100 flex gap-6">
+                    <div class="shrink-0 w-16 h-16 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center">
+                        <i data-lucide="factory" class="w-8 h-8"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">Industrial IoT (IIoT)</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Diterapkan dalam skala industri untuk meningkatkan produktivitas dan keselamatan kerja.</p>
+                        <ul class="text-xs text-slate-400 space-y-1">
+                            <li>• Monitoring Mesin (Predictive Maintenance)</li>
+                            <li>• Manajemen Supply Chain Otomatis</li>
+                            <li>• Robotik Industri yang Saling Terhubung</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Jenis 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover-card border border-slate-100 flex gap-6">
+                    <div class="shrink-0 w-16 h-16 bg-red-100 text-red-600 rounded-2xl flex items-center justify-center">
+                        <i data-lucide="heart-pulse" class="w-8 h-8"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">Internet of Medical Things (IoMT)</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Menghubungkan perangkat medis ke jaringan kesehatan untuk pemantauan pasien jarak jauh.</p>
+                        <ul class="text-xs text-slate-400 space-y-1">
+                            <li>• Monitor Detak Jantung Wearable</li>
+                            <li>• Smart Hospital Management</li>
+                            <li>• Infus & Alat Medis Terkoneksi</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Jenis 4 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm hover-card border border-slate-100 flex gap-6">
+                    <div class="shrink-0 w-16 h-16 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center">
+                        <i data-lucide="truck" class="w-8 h-8"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">IoT Transportasi & Logistik</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Mengoptimalkan mobilitas barang dan manusia melalui data lokasi dan kondisi kendaraan.</p>
+                        <ul class="text-xs text-slate-400 space-y-1">
+                            <li>• Manajemen Armada (Fleet Tracking)</li>
+                            <li>• Smart Parking Systems</li>
+                            <li>• Kontrol Kargo Suhu Dingin (Cold Chain)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Section Manfaat IoT (NARATIF) -->
+    <section class="py-24 px-6 bg-white reveal">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Mengapa Kita Membutuhkan IoT?</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">Manfaat IoT bukan sekadar efisiensi, tapi tentang menciptakan nilai baru dari data.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="trending-up" class="w-10 h-10"></i>
+                    </div>
+                    <h5 class="font-bold text-lg mb-3">Efisiensi Maksimal</h5>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Proses manual yang lambat digantikan oleh sistem yang bekerja 24/7 tanpa henti, mengurangi risiko human error.
+                    </p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-purple-50 text-purple-600 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="cog" class="w-10 h-10"></i>
+                    </div>
+                    <h5 class="font-bold text-lg mb-3">Otomatisasi Cerdas</h5>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Perangkat dapat beraksi berdasarkan pemicu (trigger). Misal: penyiram tanaman menyala saat tanah terdeteksi kering.
+                    </p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="eye" class="w-10 h-10"></i>
+                    </div>
+                    <h5 class="font-bold text-lg mb-3">Monitoring Terpusat</h5>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Semua data bisa dipantau dalam satu dashboard. Anda tahu kondisi gudang di Jakarta saat sedang berada di luar kota.
+                    </p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="banknote" class="w-10 h-10"></i>
+                    </div>
+                    <h5 class="font-bold text-lg mb-3">Cost Reduction</h5>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Menghemat pengeluaran jangka panjang dengan deteksi dini masalah sebelum terjadi kerusakan fatal yang mahal.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Section Kelebihan & Kekurangan (DETAIL) -->
+    <section class="py-24 px-6 bg-tech-dark text-white reveal">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <!-- Kelebihan -->
+                <div>
+                    <h3 class="text-2xl font-bold text-indigo-400 mb-8 flex items-center gap-3">
+                        <i data-lucide="plus-circle"></i> Kelebihan & Keunggulan
+                    </h3>
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <div class="text-4xl font-extrabold text-indigo-500/30">01</div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2">Produktivitas Skala Besar</h4>
+                                <p class="text-slate-400 leading-relaxed">Mampu mengelola ribuan aset secara bersamaan dengan koordinasi data yang sinkron, meningkatkan output perusahaan hingga 2x lipat.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="text-4xl font-extrabold text-indigo-500/30">02</div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2">Keputusan Berbasis Data (Data-Driven)</h4>
+                                <p class="text-slate-400 leading-relaxed">Keputusan tidak lagi berdasarkan insting, melainkan data nyata yang terkumpul dari sensor, meminimalkan risiko kegagalan strategi.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="text-4xl font-extrabold text-indigo-500/30">03</div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2">Interkonektivitas Global</h4>
+                                <p class="text-slate-400 leading-relaxed">Memungkinkan ekosistem di mana perangkat dari merek berbeda dapat bekerja sama untuk menciptakan satu lingkungan yang cerdas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kekurangan -->
+                <div>
+                    <h3 class="text-2xl font-bold text-red-400 mb-8 flex items-center gap-3">
+                        <i data-lucide="minus-circle"></i> Tantangan & Kekurangan
+                    </h3>
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <div class="text-4xl font-extrabold text-red-500/30">01</div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2">Privasi & Keamanan Siber</h4>
+                                <p class="text-slate-400 leading-relaxed">Setiap titik koneksi adalah pintu masuk bagi peretas. Jika satu perangkat bobol, seluruh jaringan data pribadi atau perusahaan terancam.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="text-4xl font-extrabold text-red-500/30">02</div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2">Kompleksitas & Pemeliharaan</h4>
+                                <p class="text-slate-400 leading-relaxed">Mengelola ribuan sensor memerlukan keahlian teknis tinggi. Jika terjadi kegagalan sistem pusat, seluruh perangkat bisa lumpuh seketika.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="text-4xl font-extrabold text-red-500/30">03</div>
+                            <div>
+                                <h4 class="font-bold text-xl mb-2">Standarisasi Masalah</h4>
+                                <p class="text-slate-400 leading-relaxed">Belum adanya standar global yang seragam membuat integrasi antar produsen terkadang sulit dan memerlukan biaya tambahan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Section Studi Kasus (KOMPREHENSIF) -->
+    <section class="py-24 px-6 reveal">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16">Studi Kasus: Smart City (Kota Pintar)</h2>
+            
+            <div class="bg-white rounded-[40px] shadow-2xl border border-slate-100 overflow-hidden flex flex-col lg:flex-row">
+                <div class="lg:w-2/5 relative">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1200" alt="Tech City" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-indigo-900/40 flex items-center justify-center">
+                        <div class="text-white text-center p-8">
+                            <h4 class="text-3xl font-bold">Smart Infrastructure</h4>
+                            <p class="text-indigo-100 mt-2">Transformasi urban melalui data</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-3/5 p-12 lg:p-16">
+                    <div class="inline-block px-4 py-1 bg-indigo-50 text-indigo-600 rounded-full text-xs font-bold mb-6">IMPLEMENTASI NYATA</div>
+                    <h3 class="text-3xl font-bold mb-6">Bagaimana IoT Mengelola Kota?</h3>
+                    <p class="text-slate-600 text-lg mb-8 leading-relaxed">
+                        Smart City menggunakan ribuan sensor untuk mengumpulkan data dari berbagai titik kota guna meningkatkan efisiensi operasional dan kualitas layanan publik.
+                    </p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-slate-100 flex items-center justify-center shrink-0">
+                                <i data-lucide="traffic-cone" class="text-indigo-600"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold">Sistem Lalu Lintas Adaptif</h5>
+                                <p class="text-sm text-slate-500">Lampu merah yang durasinya berubah otomatis sesuai kepadatan kendaraan yang dibaca sensor, mengurangi kemacetan hingga 35%.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-slate-100 flex items-center justify-center shrink-0">
+                                <i data-lucide="lightbulb" class="text-indigo-600"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold">Penerangan Jalan Pintar</h5>
+                                <p class="text-sm text-slate-500">Lampu jalan meredup saat tidak ada pejalan kaki atau kendaraan, dan terang maksimal saat terdeteksi aktivitas. Menghemat listrik kota secara signifikan.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-slate-100 flex items-center justify-center shrink-0">
+                                <i data-lucide="cloud-rain" class="text-indigo-600"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold">Peringatan Dini Bencana</h5>
+                                <p class="text-sm text-slate-500">Sensor ketinggian air sungai memberikan notifikasi instan ke aplikasi warga sebelum banjir terjadi, meminimalkan korban dan kerugian material.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer -->
+    <footer class="bg-white border-t border-slate-200 py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-indigo-600 rounded-2xl flex items-center justify-center text-white shadow-lg">
+                        <i data-lucide="infinity"></i>
+                    </div>
+                    <span class="text-2xl font-black text-slate-900 tracking-tighter">IoT ACADEMY</span>
+                </div>
+                <div class="flex gap-8 text-sm font-semibold text-slate-500">
+                    <a href="#definisi" class="hover:text-indigo-600 transition">Beranda</a>
+                    <a href="#definisi" class="hover:text-indigo-600 transition">Definisi</a>
+                    <a href="#definisi" class="hover:text-indigo-600 transition">Studi Kasus</a>
+                </div>
+            </div>
+            
+            <div class="bg-slate-50 p-8 rounded-3xl flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-center md:text-left">
+                    <p class="text-slate-400 text-sm mb-1 uppercase font-bold tracking-widest">Presenter</p>
+                    <p class="text-xl font-bold text-slate-900">[Vascal Dhemian (023125114), Aqilla Ahmad (023125103), Aril Arijki (023125093)]</p>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-slate-400 text-sm mb-1 uppercase font-bold tracking-widest">Mata Kuliah</p>
+                    <p class="text-xl font-bold text-slate-900">Fundamental Computer of Networking</p>
+                </div>
+            </div>
+            
+            <p class="text-center text-slate-400 text-xs mt-12">
+
+
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Enhanced Scroll Reveal Animation
+        const reveals = document.querySelectorAll(".reveal");
+
+        function reveal() {
+            for (let i = 0; i < reveals.length; i++) {
+                let windowHeight = window.innerHeight;
+                let elementTop = reveals[i].getBoundingClientRect().top;
+                let elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // Trigger initial check
+        window.onload = reveal;
+    </script>
+</body>
+</html>
